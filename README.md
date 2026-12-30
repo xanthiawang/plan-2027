@@ -1,13 +1,10 @@
-# ORBITA 能弹的演示
+# 2027 规划里的演示
 
-能拆给朋友一起弹的 AI 吉他。合起来是一把琴，拆开是主体、钢琴颈和波纹鼓三件，每件都能在网页上直接弹，没人弹的那几件交给 AI。
+都能直接打开，不用登录。
 
-在线弹 https://xanthiawang.github.io/orbita-demo/
-
-用电脑浏览器打开，点一个和弦，在金色的弦上划过去就是扫弦。点「开始合奏」以后，AI 会接上其余两件。第一次合奏要加载约 8 MB 的模型。
-
-话筒只用来听音高，声音在浏览器里处理，不会上传。
+- [ORBITA 吉他](https://xanthiawang.github.io/plan-2027/orbita/)，能拆给朋友一起弹的 AI 吉他。用电脑打开，点一个和弦，在金色的弦上划过去就是扫弦。
+- [临场 三局试玩](https://xanthiawang.github.io/plan-2027/linchang/)，用说话做出来的三个小游戏。
 
 ## 用到的开源代码
 
-AI 键盘伴奏用的是 Google Magenta 的 [magentamusic.js](https://github.com/magenta/magenta-js) 和它的 chord_pitches_improv 模型，按 Apache License 2.0 使用，许可全文见 [vendor/LICENSE](vendor/LICENSE)。
+ORBITA 的 AI 键盘伴奏用的是 Google Magenta 的 [magentamusic.js](https://github.com/magenta/magenta-js) 和 chord_pitches_improv 模型，按 Apache License 2.0 使用，许可全文见 [orbita/vendor/LICENSE](orbita/vendor/LICENSE)。临场用的是 [three.js](https://threejs.org/)，按 MIT 许可使用，许可全文在网页源码末尾。
